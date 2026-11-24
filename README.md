@@ -2,6 +2,10 @@
 
 Pick two countries and see how their relationship unfolded from 1816 onward: **alliances, wars, diplomatic ties and who was in charge**. Each country also has a profile page (leaders, inter-state wars, civil wars, alliance partners).
 
+
+https://github.com/user-attachments/assets/933e494b-7f78-414e-9bb5-6657ec5a1351
+
+
 ```
  CSV files                 C# ETL (Importer)              SQL Server                 ASP.NET Core API           Browser
  COW alliances ─┐          parse → clean dates →          dbo.Country                /api/meta                  plain HTML/JS
